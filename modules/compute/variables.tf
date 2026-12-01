@@ -89,3 +89,9 @@ variable "tags" {
   type        = map(string)
   default     = {}
 }
+
+variable "encrypt_root_volume" {
+  description = "Chiffre le disque racine. A desactiver dans AWS Academy si le lancement echoue (Client.InternalError)."
+  type        = bool
+  default     = true
+}

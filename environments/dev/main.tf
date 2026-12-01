@@ -39,14 +39,15 @@ module "load_balancer" {
 module "compute" {
   source = "../../modules/compute"
 
-  project_name      = var.project_name
-  environment       = var.environment
-  subnet_ids        = module.network.private_app_subnet_ids
-  security_group_id = module.security.app_security_group_id
-  target_group_arn  = module.load_balancer.target_group_arn
-  instance_type     = var.instance_type
-  min_size          = var.min_size
-  max_size          = var.max_size
-  desired_capacity  = var.min_size
-  tags              = local.common_tags
+  project_name        = var.project_name
+  environment         = var.environment
+  subnet_ids          = module.network.private_app_subnet_ids
+  security_group_id   = module.security.app_security_group_id
+  target_group_arn    = module.load_balancer.target_group_arn
+  instance_type       = var.instance_type
+  min_size            = var.min_size
+  max_size            = var.max_size
+  desired_capacity    = var.min_size
+  encrypt_root_volume = false
+  tags                = local.common_tags
 }

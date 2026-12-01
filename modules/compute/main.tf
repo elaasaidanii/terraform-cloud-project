@@ -52,7 +52,7 @@ resource "aws_launch_template" "this" {
     ebs {
       volume_size           = 8
       volume_type           = "gp3"
-      encrypted             = true
+      encrypted             = var.encrypt_root_volume
       delete_on_termination = true
     }
   }
