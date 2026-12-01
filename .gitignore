@@ -18,3 +18,4 @@ credentials
 .DS_Store
 .vscode/
 sandbox/
+backend.hcl
