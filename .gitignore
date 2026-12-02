@@ -2,19 +2,16 @@
 .terraform/
 *.tfstate
 *.tfstate.*
-*.tfplan
+*.tfvars
+!*.tfvars.example
 tfplan
-plan.txt
-terraform.tfvars
-*.auto.tfvars
+*.tfplan
 crash.log
+.terraform.lock.hcl.bak
 
-# Secrets
-.aws/
-credentials
-.env
+# Fichiers propres à l'environnement (contiennent le numéro de compte)
+backend.hcl
 
-# Système et éditeur
+# Divers
+*.log
 .DS_Store
-.vscode/
-sandbox/
