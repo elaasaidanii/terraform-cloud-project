@@ -27,6 +27,24 @@ variable "vpc_cidr" {
   default     = "10.20.0.0/16"
 }
 
+variable "instance_type" {
+  description = "Type d'instance EC2."
+  type        = string
+  default     = "t3.micro"
+}
+
+variable "min_size" {
+  description = "Nombre minimal d'instances."
+  type        = number
+  default     = 2
+}
+
+variable "max_size" {
+  description = "Nombre maximal d'instances."
+  type        = number
+  default     = 4
+}
+
 variable "db_instance_class" {
   description = "Classe d'instance RDS."
   type        = string
