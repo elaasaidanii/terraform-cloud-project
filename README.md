@@ -16,14 +16,14 @@ Plateforme AWS haute disponibilité, déployée avec Terraform et pilotée par u
 | Niveau | Module | Statut |
 |---|---|---|
 | 0 | Setup | Terminé |
-| 1 | Backend S3 | Terminé (script idempotent) |
-| 2 | Network | À faire |
-| 3 | Security | À faire |
-| 4 | Load balancer | À faire |
-| 5 | Compute | À faire |
-| 6 | Database | À faire |
-| 7 | Storage | À faire |
-| 8 | Pipeline CI/CD | À faire |
+| 1 | Backend S3 | Terminé |
+| 2 | Network | Terminé |
+| 3 | Security | Terminé |
+| 4 | Load balancer |Terminé |
+| 5 | Compute |Terminé|
+| 6 | Database | Terminé |
+| 7 | Storage |Terminé |
+| 8 | Pipeline CI/CD |Terminé |
 
 ## Documentation
 
