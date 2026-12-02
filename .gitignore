@@ -18,3 +18,8 @@ credentials
 .DS_Store
 .vscode/
 sandbox/
+
+backend.hcl
+*.tfvars
+tfplan
+.terraform/

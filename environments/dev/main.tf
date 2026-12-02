@@ -35,3 +35,24 @@ module "load_balancer" {
   public_subnet_ids = module.network.public_subnet_ids
   security_group_id = module.security.alb_security_group_id
 }
+
+module "database" {
+  source = "../../modules/database"
+
+  project_name      = var.project_name
+  environment       = var.environment
+  subnet_ids        = module.network.private_db_subnet_ids
+  security_group_id = module.security.db_security_group_id
+  db_instance_class = var.db_instance_class
+  multi_az          = true
+  tags              = local.common_tags
+}
+
+module "storage" {
+  source = "../../modules/storage"
+
+  project_name  = var.project_name
+  environment   = var.environment
+  force_destroy = true
+  tags          = local.common_tags
+}
